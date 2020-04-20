@@ -1,5 +1,18 @@
 Here we'll see how to obtain a GDB version that supports Python on a Raspberry Pi 3 Raspbian version.
 
+- [Version check: raspbian version used](#version-check--raspbian-version-used)
+- [Test if gdb supports python](#test-if-gdb-supports-python)
+- [Install gnat](#install-gnat)
+- [Install GDB](#install-gdb)
+  * [Download](#download)
+    + [Install](#install)
+      - [Check readme](#check-readme)
+    + [Perform the build](#perform-the-build)
+    + [Perform installation](#perform-installation)
+    + [Check path GDB versus newly built GDB](#check-path-gdb-versus-newly-built-gdb)
+
+***
+
 # Version check: raspbian version used
 
 ```lsb_release -a```
@@ -237,3 +250,12 @@ gives:
 >     (more lines)
 
 So there is some kind of collisions between the gdb exe ?!
+
+**After reboot, everything went fine:**
+
+```gdb --version```
+
+gives:
+>     GNU gdb (GDB) 8.3.1
+>     (more lines)
+
